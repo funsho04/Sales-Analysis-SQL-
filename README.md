@@ -37,7 +37,8 @@ GROUP BY a.FirstName, b.SalesTerritoryGroup, a.Title, a.LastName, e.CurrencyName
 ORDER BY 1 ASC, 6 DESC
 ## Visual Output
 
-![](Github_Code_1.png)	
+## Visual Output
+![](Github_Code_1_Output.png)	
 
 ## Tools Used
 * SQL (replace with your dialect: PostgreSQL / MySQL / SQL Server / DuckDB)
