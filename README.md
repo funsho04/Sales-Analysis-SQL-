@@ -23,7 +23,7 @@ Brief 1–2-sentence summary of the business problem or dataset you analyzed.
 -- Include Full employee First_Name, Last_Name, Employee Title, Currency Name and total sales amount. 
 -- sorted by Employee First_Name and Sales Amount.
 
-*****
+----
 SELECT TOP(100) a.FirstName, a.LastName, a.Title, b.SalesTerritoryGroup, e.CurrencyName, CAST(SUM(SalesAmount) AS DECIMAL(10,2)) AS Total_Sales
     FROM DimEmployee a
         JOIN DimSalesTerritory b 
@@ -36,6 +36,7 @@ WHERE a.Title = 'Sales Representative' AND b.SalesTerritoryGroup = 'Europe'
 GROUP BY a.FirstName, b.SalesTerritoryGroup, a.Title, a.LastName, e.CurrencyName
 ORDER BY 1 ASC, 6 DESC
 ## Visual Output
+
 ![](Github_Code_1.png)	
 
 ## Tools Used
