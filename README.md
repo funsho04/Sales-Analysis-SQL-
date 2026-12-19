@@ -36,7 +36,7 @@ WHERE a.Title = 'Sales Representative' AND b.SalesTerritoryGroup = 'Europe'
 GROUP BY a.FirstName, b.SalesTerritoryGroup, a.Title, a.LastName, e.CurrencyName
 ORDER BY 1 ASC, 6 DESC
 ## Visual Output
-![SQL Project Output](https://img.pixelvault.dev/playground/tmp_osh13val7xta.png)
+![](Github_Code_1.png)	
 
 ## Tools Used
 * SQL (replace with your dialect: PostgreSQL / MySQL / SQL Server / DuckDB)
